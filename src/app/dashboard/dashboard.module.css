@@ -1,0 +1,48 @@
+.container {
+  padding: 24px;
+  background: #0b1220;
+  min-height: 100vh;
+  color: #e5e7eb;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.card {
+  background: #0f172a;
+  border: 1px solid #1f2937;
+  padding: 16px;
+  border-radius: 14px;
+}
+
+.card p {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.card h2 {
+  font-size: 22px;
+  margin-top: 6px;
+}
+
+.section {
+  margin-top: 28px;
+  padding: 18px;
+  border-radius: 14px;
+  background: #0f172a;
+  border: 1px solid #1f2937;
+}
+
+.subtext {
+  font-size: 13px;
+  color: #9ca3af;
+}
